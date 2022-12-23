@@ -31,11 +31,11 @@
 **不建议用图片代替配方**，最好要用代替的符号；
 例：
 
-[1, 1, 1]1=铁锭（矿物词典/标签：ingotIron/forge:ingots/iron）， 2=木棍（矿物词典/标签：）
+"111"1=铁锭（矿物词典/标签：ingotIron/forge:ingots/iron）， 2=木棍（矿物词典/标签：）
 
-[空,2,空]产物：铁镐， 数量：1个
+" 2 "产物：铁镐， 数量：1个
 
-[空,2,空]有序配方
+" 2 "有序配方(填"无序配方"则为无序配方，也可填其他种类的配方)
 
 ## 须知
 1. 创建/更改完内容后在更改备注中写明版本和更改者名字，例：a1.2 for YTXSY （aX.X为Alpha测试， bX.X为Beta测试， vX.X为正式版。）；
@@ -46,3 +46,5 @@
 MC百科(MCMOD)链接：**_[→点这个←](https://www.mcmod.cn/class/7424.html)或https://www.mcmod.cn/class/7424.html_**
 
 GitHub(项目库)链接： **_[→点这个←](https://github.com/YTXSY/ExtraRecipe-1.12.2-Forge)或https://github.com/YTXSY/ExtraRecipe-1.12.2-Forge_**
+
+此页面的历史(更改历史)：**_[→点这个←](https://github.com/YTXSY/ExtraRecipe-1.12.2-Forge/wiki/Home/_history)或https://github.com/YTXSY/ExtraRecipe-1.12.2-Forge/wiki/Home/_history_**
